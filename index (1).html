@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body Scent — น้ำหอมฉีดตัวสำหรับทุกอารมณ์</title>
+  <meta name="description" content="Body Scent น้ำหอมฉีดตัวและโรลออน 4 อารมณ์ Fresh, Sweet, Confident และ Romance ในราคาที่เข้าถึงได้">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* page-specific layout only; theme lives in style.css */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: calc(100vh - 5.5rem);
+      min-height: calc(100svh - 5.5rem);
+      padding: var(--s-5) 0;
+    }
+    .hero h1 {
+      text-wrap: balance;
+    }
+    .hero .btn {
+      margin-top: var(--s-2);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">BODY SCENT</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html" aria-current="page">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Body Scent — กลิ่นหอมที่ใช่ในทุกอารมณ์ของคุณ เติมความมั่นใจให้ทุกวันเป็นวันพิเศษในราคาที่เข้าถึงได้</h1>
+        <a class="btn" href="product.html">ดูสินค้าทั้งหมด</a>
+      </div>
+    </section>
+
+    <section class="section section--cream" aria-labelledby="mood-heading">
+      <div class="container">
+        <div class="section-head text-center">
+          <h2 id="mood-heading">เลือกกลิ่นตามอารมณ์ของคุณ</h2>
+          <hr class="rule">
+          <p>สี่อารมณ์ สี่บุคลิก เลือกกลิ่นที่ตรงกับคุณในวันนี้</p>
+        </div>
+
+        <div class="mood-grid">
+          <a class="mood-card mood-fresh" href="product.html?mood=fresh">
+            <h3>Fresh</h3>
+            <span class="mood-rule"></span>
+            <p>ปลุกความตื่นตัวให้พร้อมรับวันใหม่ด้วยความหอมโปร่งเบาสบาย ให้ความรู้สึกสะอาดเหมือนเพิ่งอาบน้ำเสร็จใหม่ๆ ตลอดทั้งวัน</p>
+          </a>
+
+          <a class="mood-card mood-sweet" href="product.html?mood=sweet">
+            <h3>Sweet</h3>
+            <span class="mood-rule"></span>
+            <p>โอบกอดความรู้สึกด้วยความหวานแผ่วเบาที่ชวนให้สบายใจ สะท้อนเสน่ห์ความอ่อนโยน น่ารัก และเป็นกันเอง</p>
+          </a>
+
+          <a class="mood-card mood-confident" href="product.html?mood=confident">
+            <h3>Confident</h3>
+            <span class="mood-rule"></span>
+            <p>เสริมบุคลิกให้ดูดี น่าเชื่อถือ และสุขุมนุ่มลึก ด้วยกลิ่นหอมสะอาดที่ช่วยสร้างความประทับใจแรกทุกครั้งที่พบปะผู้คน</p>
+          </a>
+
+          <a class="mood-card mood-romance" href="product.html?mood=romance">
+            <h3>Romance</h3>
+            <span class="mood-rule"></span>
+            <p>เติมเสน่ห์อันอบอุ่นและน่าหลงใหลด้วยความหวานที่ลุ่มลึกขึ้น สร้างแรงดึงดูดที่ชวนให้คนรอบข้างจดจำไม่รู้ลืม</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Body Scent</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
